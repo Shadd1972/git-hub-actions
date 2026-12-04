@@ -64,5 +64,5 @@ jobs:
           with:
             path: './out'
         - name: deploy
-          is: deployment
+          id: deployment
           uses: actions/deploy-pages@v4
